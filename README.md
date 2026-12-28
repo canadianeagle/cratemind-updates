@@ -6,11 +6,13 @@ Search the folders you already own by tempo, key, sound type or tag. Hear a loop
 
 ![CRATEMIND library populated with analyzed audio, BPM, key and sample type.](https://pub-6083e6c138814c7ab54752ad53b632a6.r2.dev/cratemind/library-2a2cb531849f.png)
 
-## Listen and download
+## Listen and browse sound packs
 
-[Listen to CRATEMIND on Truevined](https://www.truevined.com/plugins/cratemind#plugin-demos) · [Free WAV and SFZ packs](https://www.truevined.com/plugins/cratemind#plugin-packs)
+[Listen to CRATEMIND on Truevined](https://www.truevined.com/plugins/cratemind#plugin-demos) · [Browse sound packs](https://www.truevined.com/plugins/cratemind#plugin-packs)
 
-[Download the Windows x64 setup · 0.4.2](https://github.com/canadianeagle/cratemind-updates/releases/download/installer-v0.4.2/CRATEMIND-0.4.2-Windows-Setup.exe) for free. An activation code unlocks processing. Check [license availability on Truevined](https://www.truevined.com/plugins/cratemind) before installing. The setup is unsigned and Windows may display an unknown publisher warning.
+Audio previews are public. Downloading full WAV and SFZ archives requires a qualifying plugin purchase.
+
+[Download the Windows x64 setup · 0.4.2](https://github.com/canadianeagle/cratemind-updates/releases/download/installer-v0.4.2/CRATEMIND-0.4.2-Windows-Setup.exe) for free. An activation code unlocks processing. New licenses are currently unavailable. Check [license availability on Truevined](https://www.truevined.com/plugins/cratemind) before installing. The setup is unsigned and Windows may display an unknown publisher warning.
 
 **Setup SHA-256** `fc74df5b3ef21f83a051b7bd239776cec13e77366432e916ade1878c3df27f3e`
 
